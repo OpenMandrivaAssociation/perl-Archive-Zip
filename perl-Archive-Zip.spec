@@ -1,5 +1,5 @@
 %define upstream_name    Archive-Zip
-%bcond_with tests
+%bcond_without tests
 
 Summary:	Provide an interface to ZIP archive files
 Name:		perl-%{upstream_name}
@@ -16,9 +16,6 @@ BuildRequires:	perl-devel
 BuildRequires:	perl(Compress::Zlib)
 BuildRequires:	perl(File::Which)
 BuildRequires:	pkgconfig(zlib)
-# For tests only
-BuildRequires:	perl(SUPER)
-BuildRequires:	perl(Test::MockModule)
 
 %description
 A Perl module that provides an interface to ZIP archive files.
@@ -32,7 +29,6 @@ A Perl module that provides an interface to ZIP archive files.
 
 %if %{with tests}
 %check
-# Disabled because of Test-MockModule dependency
 make test
 %endif
 
