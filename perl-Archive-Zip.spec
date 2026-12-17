@@ -3,7 +3,7 @@
 
 Summary:	Provide an interface to ZIP archive files
 Name:		perl-%{upstream_name}
-Version:	1.68
+Version:	1.70
 Release:	1
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
